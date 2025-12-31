@@ -25,7 +25,7 @@ while True:
     mp_image = mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb)
 
     result = detector.detect_for_video(mp_image, int(cap.get(cv2.CAP_PROP_POS_MSEC)))
-
+    #main logic to draw landmarks
     if result.pose_landmarks:
         for landmark in result.pose_landmarks[0]:
             h, w, _ = frame.shape
